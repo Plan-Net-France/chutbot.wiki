@@ -7,5 +7,3 @@ Déballez, branchez… au-delà de 50 dB, ChutBot se fait entendre et incite au 
 Et si, au-delà de votre environnement de travail, les bouleversements de votre métier vous posent quelques soucis, Plan.Net France peut vous accompagner et déployer des solutions digitales innovantes au service de la performance et de la stabilité de vos écosystèmes digitaux. N’hésitez pas à partager vos problématiques business avec nous !
 
 L’équipe Plan.Net France
-
-![chutbot](https://user-images.githubusercontent.com/61551875/78982143-c0fa7c80-7b21-11ea-9371-4eed48989981.png)
