@@ -1,4 +1,8 @@
 # Bienvenue dans le wiki du ChutBot by Plan.Net 
+[1| Fichiers Découpe](https://github.com/Plan-Net-France/chutbot/wiki/1%7C-Fichiers-D%C3%A9coupe)
+[2| Séquence sonore](https://github.com/Plan-Net-France/chutbot/wiki/2%7C-S%C3%A9quence-sonore)
+[3| Éléments & Matériaux](https://github.com/Plan-Net-France/chutbot/wiki/3%7C-%C3%89l%C3%A9ments-&-Mat%C3%A9riaux)
+
 Open-space, flex-office, remote-office, télétravail… Les habitudes du travail changent au rythme des révolutions technologiques. Mais malheureusement, le gain de flexibilité ne va pas toujours de pair avec plus de vivre-ensemble.
 
 Pour bien démarrer l’année, Plan.Net France vous aide à retrouver une ambiance de travail studieuse, chez vous ou dans l’open-space. Voici le ChutBot : un assistant qui se charge de ramener le calme autour de vous. 
