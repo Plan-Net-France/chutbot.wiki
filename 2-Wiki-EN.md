@@ -1,4 +1,4 @@
-# Welcome to the ChutBot by Plan.Net wiki
+# Welcome to the ChutBot wiki, by Plan.Net
 Work habits do change to the pace of technological revolutions and work dynamics such as open spaces, flex offices, remote offices or telework are increasingly common.
 
 Unfortunately, what was gained in terms of flexibility does not go hand in hand with harmonious living together.
