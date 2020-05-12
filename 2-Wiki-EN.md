@@ -2,9 +2,9 @@
 
 [2.1 Laser cutting files](2.1--Laser-cutting-files)
 
-[2.2 Sounds](2.2--Sounds)
+[2.2 Sounds](2.2-Sounds)
 
-[2.3 Elements & Materials](2.3--Elements-&-Materials)
+[2.3 Elements & Materials](2.3-Elements-&-Materials)
 
 Work habits do change to the pace of technological revolutions and work dynamics such as open spaces, flex offices, remote offices or telework are increasingly common.
 
