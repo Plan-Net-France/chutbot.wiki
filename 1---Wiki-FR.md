@@ -1,8 +1,8 @@
 # Bienvenue dans le wiki du ChutBot by Plan.Net 
 
-1. [Fichiers Découpe](Fichiers-Découpe)
-2. [Séquences sonore](Séquences-sonore)
-3. [Éléments & Matériaux](Éléments-&-Matériaux)
+[Fichiers Découpe](1.1-Fichiers-Découpe)
+[Séquences sonore](1.2-Séquence-sonore)
+[Éléments & Matériaux](1.3--Éléments-&-Matériaux)
 
 Open-space, flex-office, remote-office, télétravail… Les habitudes du travail changent au rythme des révolutions technologiques. Mais malheureusement, le gain de flexibilité ne va pas toujours de pair avec plus de vivre-ensemble.
 
